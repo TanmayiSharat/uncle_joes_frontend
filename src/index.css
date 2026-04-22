@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Georgia", serif;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  
+  --color-minimal-bg: #FDFCFB;
+  --color-minimal-ink: #3C2F2F;
+  --color-minimal-accent: #8B5E3C;
+  --color-minimal-line: #EAE0D5;
+  --color-minimal-sidebar: #F9F7F5;
+}
+
+@layer base {
+  body {
+    @apply bg-minimal-bg text-minimal-ink font-sans antialiased;
+  }
+  
+  .serif {
+    @apply font-serif italic;
+  }
+}
+
+.section-label {
+  @apply text-[10px] uppercase tracking-[0.15em] text-minimal-accent font-bold mb-6 block;
+}
+
+.minimal-card {
+  @apply bg-white border border-minimal-line rounded-xl p-5 shadow-[0_2px_4px_rgba(0,0,0,0.02)] transition-opacity duration-300;
+}
+
+.hours-tag {
+  @apply inline-block mt-3 text-[11px] font-semibold text-minimal-accent bg-minimal-sidebar px-2 py-0.5 rounded;
+}
+
+.menu-item-container {
+  @apply flex justify-between items-start mb-6 border-b border-minimal-line/50 pb-3;
+}
+
+.price-text {
+  @apply font-serif italic text-lg text-minimal-ink;
+}
